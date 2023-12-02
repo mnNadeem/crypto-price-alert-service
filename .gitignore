@@ -1,0 +1,17 @@
+# Binaries
+price-tracker
+*.exe
+
+# Go
+vendor/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+
+# Env
+.env
+.env.*
